@@ -234,3 +234,7 @@ MIT License - 2026
   <a href="https://clashhub.net">ClashHub</a> |
   <a href="https://clash-for-windows.net">CFW官网</a>
 </p>
+
+---
+
+> 更多 VPS & Clash 工具，请查看 [Awesome VPS & Clash Tools](https://github.com/CG-spring/awesome-vps-clash-tools) 精选合集
